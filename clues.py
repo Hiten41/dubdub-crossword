@@ -31,7 +31,9 @@ def passages(article):
                          r"sign up|Guardian|magazine|link|click|spoiler|pictures|"
                          r"download|available to|watch now|episode guide)\b", line, re.I):
                 continue
-            if line.startswith(("His ", "Her ", "Their ", "As ", "For ", "If ", "Just ")):
+            if line.startswith(("His ", "Her ", "Their ", "As ", "For ", "If ", "Just ", "Until ")):
+                continue
+            if re.search(r"\b(?:he|she|his|her|they|their|them)\b", line, re.I):
                 continue
             yield line.rstrip(".")
 

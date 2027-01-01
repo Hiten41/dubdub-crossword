@@ -39,14 +39,19 @@ def links(day, topic):
 
 
 def india_links(day, topic):
-    section = {"sports": "sports", "entertainment": "movies", "current_affairs": "india"}[topic]
-    archive = page("https://www.indiatoday.in/" + section)
+    sections = {
+        "sports": ("sports/cricket", "sports/football", "sports/tennis", "sports"),
+        "entertainment": ("movies/bollywood", "movies/regional-cinema", "television", "movies"),
+        "current_affairs": ("business", "world", "technology", "india"),
+    }
     found = {}
-    for anchor in archive.select("a[href]"):
-        url = urljoin("https://www.indiatoday.in", anchor["href"])
-        if "/story/" in url and url.endswith(str(day)):
-            found[url] = topic
-    return list(found.items())[:10]
+    for section in sections[topic]:
+        archive = page("https://www.indiatoday.in/" + section)
+        for anchor in archive.select("a[href]"):
+            url = urljoin("https://www.indiatoday.in", anchor["href"])
+            if "/story/" in url and url.endswith(str(day)):
+                found[url] = topic
+    return list(found.items())
 
 
 def index(day, item):
@@ -56,6 +61,8 @@ def index(day, item):
         stamp = article.select_one('meta[property="article:published_time"]')
         if not stamp or stamp["content"][:10] != day.isoformat():
             return None
+        for block in article.select(".author-allsection, .author-section, aside, footer"):
+            block.decompose()
         selector = ".description p" if "indiatoday.in" in url else "article p"
         paragraphs = [p.get_text(" ", strip=True) for p in article.select(selector)]
         body = " ".join(paragraphs)
@@ -77,7 +84,11 @@ def fetch(day, source="guardian", exclude=()):
     with ThreadPoolExecutor(6) as executor:
         groups = executor.map(lambda topic: discover(day, topic), SECTIONS)
         items = dict(item for group in groups for item in group)
-        fresh = [(url, topic) for url, topic in items.items() if url not in exclude]
+        groups = {topic: [] for topic in SECTIONS}
+        for url, topic in items.items():
+            if url not in exclude and len(groups[topic]) < 12:
+                groups[topic].append((url, topic))
+        fresh = [item for group in groups.values() for item in group]
         records = executor.map(lambda item: index(day, item), fresh)
         return {str(i): record for i, record in enumerate(records) if record}
 
@@ -87,10 +98,14 @@ if __name__ == "__main__":
     parser.add_argument("day", type=date.fromisoformat)
     parser.add_argument("--source", choices=["guardian", "india"], default="guardian")
     parser.add_argument("--exclude", action="append", default=[], help="Previously inspected URL")
+    parser.add_argument("--exclude-index", type=Path, help="Skip stories in an earlier index")
     args = parser.parse_args()
     path = Path(__file__).resolve().parent / "news" / f"{args.day}.json"
     if path.exists():
         parser.error(f"{path.name} already exists")
+    if args.exclude_index:
+        earlier = json.loads(args.exclude_index.read_text(encoding="utf8"))
+        args.exclude.extend(a["url"] for a in earlier.values())
     stories = fetch(args.day, args.source, args.exclude)
     if not stories:
         parser.error("No matching articles")
