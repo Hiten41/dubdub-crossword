@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+check_puzzle.py
+sample_puzzle.json
+demo.json
+preview.png
+scratch/

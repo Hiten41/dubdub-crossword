@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "####CHINA",
+    "##P#A###T",
+    "##A#S#P#K",
+    "JUSTICE#I",
+    "A#A#N#R#N",
+    "Z#D#O#E#S",
+    "Z#E###Z#O",
+    "##N#####N",
+    "#BALL####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "answer": "CASINO",
+      "clue": "Wigan venue where Russ Winstanley played records",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russ Winstanley obituary",
+        "url": "https://www.theguardian.com/music/2027/jan/01/russ-winstanley-obituary",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "1A",
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "answer": "CHINA",
+      "clue": "Country proposing limits on runaway AI models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "ATKINSON",
+      "clue": "Gus praising the new England regime",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "row": 2,
+      "col": 3,
+      "direction": "down",
+      "answer": "PASADENA",
+      "clue": "City where the Rose Bowl was postponed",
+      "topic": "sports",
+      "source": {
+        "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "answer": "PEREZ",
+      "clue": "Louie of Los Lobos",
+      "topic": "entertainment",
+      "source": {
+        "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+        "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "row": 4,
+      "col": 1,
+      "direction": "across",
+      "answer": "JUSTICE",
+      "clue": "What the Swiss president says bereaved families deserve",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+        "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "answer": "JAZZ",
+      "clue": "Genre that might not be your jam",
+      "topic": "entertainment",
+      "source": {
+        "title": "If jazz isn’t your jam, don’t worry",
+        "url": "https://www.theguardian.com/music/2027/jan/01/if-jazz-isnt-your-jam-dont-worry",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "answer": "BALL",
+      "clue": "What a cricket batter can choose to leave",
+      "topic": "sports",
+      "source": {
+        "title": "The ability to leave is crucial in cricket",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/the-ability-to-leave-is-crucial-in-cricket",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FLOODING"
+        },
+        {
+          "word": "2D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "1A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5A",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "4D",
+          "guess": "PEREZ"
+        },
+        {
+          "word": "5D",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAIRS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "1D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "5A",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "1A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "4D",
+          "guess": "PEREZ"
+        },
+        {
+          "word": "5D",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "3D",
+          "guess": "MISTAKES"
+        },
+        {
+          "word": "6A",
+          "guess": "BOWL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "1A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5A",
+          "guess": "JUSTICE"
+        },
+        {
+          "word": "4D",
+          "guess": "PEREZ"
+        },
+        {
+          "word": "5D",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "1D",
+          "guess": "CHOICE"
+        },
+        {
+          "word": "3D",
+          "guess": "RESEARCH"
+        },
+        {
+          "word": "6A",
+          "guess": "BOWL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
