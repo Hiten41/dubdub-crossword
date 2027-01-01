@@ -3,6 +3,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
+from urllib.parse import urljoin
 import argparse
 import json
 
@@ -42,7 +43,7 @@ def india_links(day, topic):
     archive = page("https://www.indiatoday.in/" + section)
     found = {}
     for anchor in archive.select("a[href]"):
-        url = anchor["href"]
+        url = urljoin("https://www.indiatoday.in", anchor["href"])
         if "/story/" in url and url.endswith(str(day)):
             found[url] = topic
     return list(found.items())[:10]
