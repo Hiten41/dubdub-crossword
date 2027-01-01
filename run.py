@@ -1,53 +1,22 @@
 import argparse
 from pathlib import Path
 import json
-import re
 
-from creator import Entry, Policy, create, serialize
-from player import LIMITS, STOP, play, tokens
+from creator import Policy, create, serialize
+from clues import generate
+from player import LIMITS, play
 
 ROOT = Path(__file__).resolve().parent
 TRAIN = ("2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29")
-FINAL = ("2026-12-30", "2026-12-31", "2027-01-01")
-
-
-def headline_entries(articles):
-    """For an unedited day, mask a distinctive content word in each headline."""
-    used = set()
-    for article in articles:
-        title = article["title"]
-        words = re.findall(r"\b[A-Za-z]{4,9}\b", title)
-        for word in sorted(words, key=lambda word: abs(len(word) - 6)):
-            answer = word.upper()
-            if answer in used or answer in STOP or answer not in article["terms"]:
-                continue
-            clue = re.sub(rf"\b{word}\b", "___", title, flags=re.IGNORECASE)
-            if answer in re.sub("[^A-Z]", "", clue.upper()):
-                continue
-            used.add(answer)
-            yield Entry(answer, clue, article)
-            break
+FINAL = ("2026-12-20", "2026-12-22", "2027-01-01")
 
 
 def load(day):
-    articles = json.loads((ROOT / "news" / f"{day}.json").read_text(encoding="utf-8"))
-    pool = []
-    active = False
-    for line in (ROOT / "facts.txt").read_text(encoding="utf-8").splitlines():
-        if line.startswith("@"):
-            active = line[1:] == day
-        elif active:
-            index, answer, clue = line.split(" ", 2)
-            article = articles[index]
-            if article["published_date"] != day or answer in re.sub("[^A-Z]", "", clue.upper()):
-                raise ValueError(line)
-            if answer not in article["terms"] and answer not in tokens(article["title"]):
-                raise ValueError(line)
-            pool.append(Entry(answer, clue, article))
-    stories = list(articles.values())
-    if not pool:
-        pool = list(headline_entries(stories))
-    return pool, stories
+    path = ROOT / "news" / f"{day}.json"
+    stories = list(json.loads(path.read_text(encoding="utf-8")).values())
+    if any(story["published_date"] != day for story in stories):
+        raise ValueError(f"Mixed publication dates in {path}")
+    return generate(stories), stories
 
 
 def round_trip(day, policy, name, suffix=""):
@@ -69,7 +38,8 @@ def round_trip(day, policy, name, suffix=""):
 
 
 def save(path, data):
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                    encoding="utf-8", newline="\n")
 
 
 def scores(puzzle):
@@ -93,6 +63,8 @@ def main():
     args = parser.parse_args()
     output = ROOT / "submission"
     output.mkdir(exist_ok=True)
+    if set(TRAIN) & set(FINAL) or len(set(FINAL)) != 3:
+        raise ValueError("The three final dates must be distinct from training dates")
     policy, log = train()
     print("Date        Sports, entertainment, current affairs")
     for row in log:

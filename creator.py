@@ -104,12 +104,13 @@ def build(pool, rng, topic_limit):
     layout = []
     remaining = list(pool)
     counts = Counter()
+    used_sources = set()
     while len(layout) < 8:
         rng.shuffle(remaining)
         if not layout:
             remaining.sort(key=lambda e: -min(7, len(e.answer)))
         for entry in remaining:
-            if counts[entry.topic] == topic_limit:
+            if counts[entry.topic] == topic_limit or entry.article["url"] in used_sources:
                 continue
             choices = list(placements(board, entry))
             if choices:
@@ -118,6 +119,7 @@ def build(pool, rng, topic_limit):
                     board[cell] = (letter, None if cell in board else direction)
                 layout.append((entry, direction, path))
                 counts[entry.topic] += 1
+                used_sources.add(entry.article["url"])
                 remaining.remove(entry)
                 break
         else:
@@ -131,11 +133,11 @@ def create(pool, policy, day, articles, suffix=""):
     evidence = {e.answer: {p: difficulty(e, docs) for p, docs in documents.items()} for e in pool}
     best = None
     best_cost = float("inf")
-    available = Counter(e.topic for e in pool)
+    available = Counter(topic for _, topic in {(e.article["url"], e.topic) for e in pool})
     if sum(min(n, 4) for n in available.values()) < 8:
         raise ValueError(f"Too few distinct stories across topics for {day}")
     topic_limit = 3 if sum(min(n, 3) for n in available.values()) >= 8 else 4
-    for _ in range(1500):
+    for _ in range(800):
         layout = build(pool, rng, topic_limit)
         if not layout:
             continue

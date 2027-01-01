@@ -1,4 +1,4 @@
-"""Build an offline index from one Guardian archive day. Requires requests and bs4."""
+"""Index dated news from a Guardian archive or India Today section pages."""
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -10,6 +10,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from player import tokens
+from clues import passages
 
 SECTIONS = {
     "sports": ("sport", "football"),
@@ -36,6 +37,17 @@ def links(day, topic):
     return list(found.items())[:10]
 
 
+def india_links(day, topic):
+    section = {"sports": "sports", "entertainment": "movies", "current_affairs": "india"}[topic]
+    archive = page("https://www.indiatoday.in/" + section)
+    found = {}
+    for anchor in archive.select("a[href]"):
+        url = anchor["href"]
+        if "/story/" in url and url.endswith(str(day)):
+            found[url] = topic
+    return list(found.items())[:10]
+
+
 def index(day, item):
     url, topic = item
     try:
@@ -43,33 +55,42 @@ def index(day, item):
         stamp = article.select_one('meta[property="article:published_time"]')
         if not stamp or stamp["content"][:10] != day.isoformat():
             return None
-        body = " ".join(p.get_text(" ", strip=True) for p in article.select("article p"))
+        selector = ".description p" if "indiatoday.in" in url else "article p"
+        paragraphs = [p.get_text(" ", strip=True) for p in article.select(selector)]
+        body = " ".join(paragraphs)
         if len(body) < 250:
             return None
         title = article.select_one("h1").get_text(" ", strip=True)
-        return dict(title=title, url=url, topic=topic, published_date=day.isoformat(),
-                    terms=dict(sorted(Counter(tokens(body)).items())))
+        record = dict(title=title, url=url, topic=topic, published_date=day.isoformat(),
+                      terms=dict(sorted(Counter(tokens(body)).items())), paragraphs=paragraphs)
+        # Retain a small source sample for offline clue generation.
+        record["paragraphs"] = list(passages(record))[1:4]
+        return record
     except requests.RequestException as error:
         print(f"Skipping {url} ({error})")
         return None
 
 
-def fetch(day):
+def fetch(day, source="guardian", exclude=()):
+    discover = india_links if source == "india" else links
     with ThreadPoolExecutor(6) as executor:
-        groups = executor.map(lambda topic: links(day, topic), SECTIONS)
+        groups = executor.map(lambda topic: discover(day, topic), SECTIONS)
         items = dict(item for group in groups for item in group)
-        records = executor.map(lambda item: index(day, item), items.items())
+        fresh = [(url, topic) for url, topic in items.items() if url not in exclude]
+        records = executor.map(lambda item: index(day, item), fresh)
         return {str(i): record for i, record in enumerate(records) if record}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("day", type=date.fromisoformat)
+    parser.add_argument("--source", choices=["guardian", "india"], default="guardian")
+    parser.add_argument("--exclude", action="append", default=[], help="Previously inspected URL")
     args = parser.parse_args()
     path = Path(__file__).resolve().parent / "news" / f"{args.day}.json"
     if path.exists():
         parser.error(f"{path.name} already exists")
-    stories = fetch(args.day)
+    stories = fetch(args.day, args.source, args.exclude)
     if not stories:
         parser.error("No matching articles")
     path.write_text(json.dumps(stories, indent=2), encoding="utf8")
