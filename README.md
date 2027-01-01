@@ -15,13 +15,15 @@ python check_puzzle.py submission/final-1.json submission/final-2.json submissio
 
 ## News and dates
 
-The creator uses 145 Guardian stories across eight dates. The daily files in `news/` contain headlines, source URLs, publication dates, topic labels and unordered word counts from article paragraphs. Publication dates were checked against the original article metadata in UTC. The submission date is January 2, 2027 in India, so the final set includes January 1.
+The daily files in `news/` contain headlines, source URLs, publication dates, topics, up to three short passages and unordered word counts from article paragraphs. The importer checks the publisher's publication timestamp against the requested date. It strips author profiles and page furniture before indexing. The player sees only the headlines and, for its own topic, the article word counts.
 
-With AI assistance, I curated one candidate answer and clue per story in `facts.txt` before running the loop. Each line gives the story ID, answer and clue. The engine checks that the answer appears in the source and is absent from the clue. It chooses eight candidates and builds the grid. The editorial pool is an input to the creator and is never passed to the player. The three final dates were excluded from policy updates. I inspected development runs on these dates, so they are a held-out comparison for the learner, with some risk of design bias.
+The five training dates are December 24, 26, 27, 28 and 29. I tested the generator on December 25. I froze the creator and player in commit `98f2226` before fetching the final stories. December 19 and 21 were new dates. January 1 was already used in an earlier experiment, so I used a fresh India Today collection and excluded the articles examined in previous runs. None of the 35 final January 1 URLs occur in the earlier two collections. January 1 is the day before the planned January 2 submission in India.
+
+`clues.py` generates the candidate pool from scratch. It selects words of four to nine letters that recur in the article, masks one occurrence in a headline or short passage, and rejects clues containing the answer. It ranks the options by context, distinctiveness, frequency and length. It keeps candidates both inside and outside the headline to vary difficulty. No answer list or handcrafted clues are required.
 
 ## How it works
 
-1. `creator.py` tries 1,500 seeded layouts. It starts near the middle and adds perpendicular words at matching letters. It rejects collisions, touching parallel runs and words extending beyond the grid. The objective penalizes squared distance from 5.35 predicted solves per persona and rewards crossings. The creator caps each topic at three words when coverage allows.
+1. `creator.py` tries 800 seeded layouts. It starts near the middle and adds perpendicular words at matching letters. It rejects collisions, touching parallel runs and words extending beyond the grid. The objective penalizes squared distance from 5.35 predicted solves per persona and rewards crossings. Each entry comes from a different story. The creator caps each topic at three words when coverage allows.
 2. `player.py` builds a fresh index for every play. The reader sees headlines on every topic and article word counts only for its own topic. It retrieves words of the required length from stories matching clue terms. It ranks by overlap, headline presence and log frequency. A correct guess reveals letters. The reader takes its most confident remaining slot, skips weak guesses and stops at three, four or six consecutive misses. The only feedback from the answer key is a boolean.
 3. The creator estimates difficulty using the same public retrieval rules. It considers which stronger candidates would be ruled out by letters from likely solves. Three passes approximate the spread of those letters. Clear means no stronger candidate remains, close means one or two remain, and obscure means more than two remain or the answer is absent from the retrieved list.
 4. Each persona and band starts with one virtual hit and miss. The creator adds one hit or miss per observed attempt and uses hits divided by total attempts, including the two virtual observations, as the next probability. Unattempted slots give no feedback. Only these counts carry over. The final policy is fixed for all three puzzles.
@@ -30,11 +32,11 @@ With AI assistance, I curated one candidate answer and clue per story in `facts.
 
 | Date | Initial sports / entertainment / current affairs | Learned sports / entertainment / current affairs |
 | --- | --- | --- |
-| Dec 30 | 5 / 4 / 4 | 6 / 5 / 6 |
-| Dec 31 | 5 / 5 / 6 | 6 / 5 / 6 |
-| Jan 1 | 6 / 6 / 4 | 5 / 6 / 5 |
+| Dec 19 | 5 / 4 / 4 | 5 / 5 / 5 |
+| Dec 21 | 6 / 5 / 6 | 5 / 5 / 5 |
+| Jan 1 | 6 / 6 / 6 | 5 / 5 / 5 |
 
-The target is 5 or 6. The initial creator hit it in 6 of 9 plays and the learned creator in 9 of 9. Across five additional seeds, the paired totals were 25/45 and 42/45. These are repeated runs on the same three dates, with a player whose retrieval rules are known to the creator.
+The target is 5 or 6. The initial creator hit it in 7 of 9 plays and the learned creator in 9 of 9. These are repeated runs on the same three dates, with a player whose retrieval rules are known to the creator.
 
 ## Try another day
 
@@ -46,4 +48,4 @@ python newsroom.py 2026-12-25
 python run.py --day 2026-12-25
 ```
 
-This retrains on the original five dates and writes `demo.json` with the frozen policy. For a day without editorial notes, the creator masks a word from each headline. This mode produced scores of 7, 7 and 8 on December 25. It is easier because readers have the headlines. The search can fail on days with sparse coverage or incompatible word lengths.
+This retrains on the original five dates and writes `demo.json` with the frozen policy. Use the optional `--source india` flag to read current India Today section pages. The default source is the Guardian archive. The search can fail on days with sparse coverage or incompatible word lengths.

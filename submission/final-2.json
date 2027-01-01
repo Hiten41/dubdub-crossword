@@ -1,44 +1,44 @@
 {
   "puzzle_id": "final-2",
-  "news_date": "2026-12-31",
+  "news_date": "2026-12-21",
   "grid": [
-    "####G####",
-    "R##CARDS#",
-    "O###R###E",
-    "B###F#I#N",
-    "IRANIAN#G",
-    "N###E#D#L",
-    "S##DLEESA",
-    "O###D#X#N",
-    "NEAL####D"
+    "H####B###",
+    "U##VALLI#",
+    "M#R##A###",
+    "PROTEST#A",
+    "H#U##T##C",
+    "R#T##SLOT",
+    "I#E#####O",
+    "E#######R",
+    "SPORTING#"
   ],
   "words": [
     {
       "id": "1D",
       "row": 1,
-      "col": 5,
+      "col": 1,
       "direction": "down",
-      "answer": "GARFIELD",
-      "clue": "Andrew who discussed cults and AI",
-      "topic": "entertainment",
+      "answer": "HUMPHRIES",
+      "clue": "Luke ___, 2024 champion, storms through",
+      "topic": "sports",
       "source": {
-        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-        "published_date": "2026-12-31"
+        "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+        "published_date": "2026-12-21"
       }
     },
     {
       "id": "2D",
-      "row": 2,
-      "col": 1,
+      "row": 1,
+      "col": 6,
       "direction": "down",
-      "answer": "ROBINSON",
-      "clue": "Cricketer remembered for a roll",
-      "topic": "sports",
+      "answer": "BLASTS",
+      "clue": "EU sends experts to Serbia to help investigate explosives factory ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Three memories of cricket in 2026: Robinson’s roll, Razaullah’s smile and relentless heat",
-        "url": "https://www.theguardian.com/sport/99-94-cricket-blog/2026/dec/31/memories-cricket-2026-robinson-razaullah-relentess-heat",
-        "published_date": "2026-12-31"
+        "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+        "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+        "published_date": "2026-12-21"
       }
     },
     {
@@ -46,69 +46,69 @@
       "row": 2,
       "col": 4,
       "direction": "across",
-      "answer": "CARDS",
-      "clue": "Gift items paused by David Jones after cyberattacks",
-      "topic": "current_affairs",
+      "answer": "VALLI",
+      "clue": "Frankie ___, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "topic": "entertainment",
       "source": {
-        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-        "published_date": "2026-12-31"
+        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+        "published_date": "2026-12-21"
       }
     },
     {
       "id": "4D",
       "row": 3,
-      "col": 9,
+      "col": 3,
       "direction": "down",
-      "answer": "ENGLAND",
-      "clue": "Side looking for answers before the South Africa decider",
-      "topic": "sports",
-      "source": {
-        "title": "South Africa learn lessons and leave England looking for answers before decider",
-        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "5D",
-      "row": 4,
-      "col": 7,
-      "direction": "down",
-      "answer": "INDEX",
-      "clue": "What the FTSE 100 is",
+      "answer": "ROUTE",
+      "clue": "Stoppage means hazardous journey via occupied southern Ukraine is only overland ___ from Russia to Crimea",
       "topic": "current_affairs",
       "source": {
-        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-        "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-        "published_date": "2026-12-31"
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "published_date": "2026-12-21"
       }
     },
     {
-      "id": "6A",
-      "row": 5,
+      "id": "5A",
+      "row": 4,
       "col": 1,
       "direction": "across",
-      "answer": "IRANIAN",
-      "clue": "Adjective describing the history in Rehearsals for a Revolution",
+      "answer": "PROTEST",
+      "clue": "Golan promised to respect valid ___ while cracking down on attempts to destabilise Israel through force",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+        "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "ACTOR",
+      "clue": "Lance Henriksen, ___ who starred in Aliens, Millennium and The Terminator, dies aged 86",
       "topic": "entertainment",
       "source": {
-        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
-        "published_date": "2026-12-31"
+        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+        "published_date": "2026-12-21"
       }
     },
     {
       "id": "7A",
-      "row": 7,
-      "col": 4,
+      "row": 6,
+      "col": 6,
       "direction": "across",
-      "answer": "DLEESA",
-      "clue": "Atlanta soul artist tipped for 2027",
-      "topic": "entertainment",
+      "answer": "SLOT",
+      "clue": "Clamour for switching Derby back to midweek ___ is seriously misplaced",
+      "topic": "sports",
       "source": {
-        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
-        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
-        "published_date": "2026-12-31"
+        "title": "Clamour for switching Derby back to midweek slot is seriously misplaced",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
+        "published_date": "2026-12-21"
       }
     },
     {
@@ -116,13 +116,13 @@
       "row": 9,
       "col": 1,
       "direction": "across",
-      "answer": "NEAL",
-      "clue": "Harrison whose contract Fleetwood Town ended",
+      "answer": "SPORTING",
+      "clue": "My ___ moment of the year took place on the streets of London",
       "topic": "sports",
       "source": {
-        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-        "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-        "published_date": "2026-12-31"
+        "title": "My sporting moment of the year took place on the streets of London",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+        "published_date": "2026-12-21"
       }
     }
   ],
@@ -131,75 +131,75 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "8A",
-          "guess": "CLUB"
-        },
-        {
-          "word": "7A",
-          "guess": "DLEESA"
-        },
-        {
-          "word": "1D",
-          "guess": "GARFIELD"
-        },
-        {
-          "word": "6A",
-          "guess": "IRANIAN"
-        },
-        {
           "word": "3A",
-          "guess": "CARDS"
+          "guess": "VALLI"
         },
         {
           "word": "2D",
-          "guess": "ROBINSON"
+          "guess": "BLASTS"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "6D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "7A",
+          "guess": "SLOT"
+        },
+        {
+          "word": "8A",
+          "guess": "SPORTING"
+        },
+        {
+          "word": "1D",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "5A",
+          "guess": "AGAINST"
+        },
+        {
+          "word": "4D",
+          "guess": "SPORT"
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "7A",
-          "guess": "DLEESA"
-        },
-        {
-          "word": "1D",
-          "guess": "GARFIELD"
-        },
-        {
-          "word": "6A",
-          "guess": "IRANIAN"
-        },
-        {
           "word": "3A",
-          "guess": "CARDS"
-        },
-        {
-          "word": "8A",
-          "guess": "FULL"
+          "guess": "VALLI"
         },
         {
           "word": "2D",
-          "guess": "CHRISTIE"
+          "guess": "BLASTS"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "7A",
+          "guess": "SLOT"
+        },
+        {
+          "word": "6D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "8A",
+          "guess": "SPORTING"
+        },
+        {
+          "word": "4D",
+          "guess": "DYLAN"
+        },
+        {
+          "word": "5A",
+          "guess": "BECAUSE"
+        },
+        {
+          "word": "1D",
+          "guess": "ALTRUISTS"
         }
       ],
       "gave_up": false,
@@ -210,39 +210,39 @@
       "attempts": [
         {
           "word": "3A",
-          "guess": "CARDS"
+          "guess": "VALLI"
         },
         {
-          "word": "4D",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "1D",
-          "guess": "GARFIELD"
-        },
-        {
-          "word": "6A",
-          "guess": "IRANIAN"
+          "word": "6D",
+          "guess": "ACTOR"
         },
         {
           "word": "7A",
-          "guess": "DLEESA"
-        },
-        {
-          "word": "5D",
-          "guess": "INDEX"
-        },
-        {
-          "word": "8A",
-          "guess": "YEAR"
+          "guess": "SLOT"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "BLASTS"
+        },
+        {
+          "word": "8A",
+          "guess": "SPORTING"
+        },
+        {
+          "word": "4D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "5A",
+          "guess": "AGAINST"
+        },
+        {
+          "word": "1D",
+          "guess": "MINISTERS"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

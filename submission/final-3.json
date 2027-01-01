@@ -2,126 +2,126 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "####CHINA",
-    "##P#A###T",
-    "##A#S#P#K",
-    "JUSTICE#I",
-    "A#A#N#R#N",
-    "Z#D#O#E#S",
-    "Z#E###Z#O",
-    "##N#####N",
-    "#BALL####"
+    "#########",
+    "#########",
+    "####A#J##",
+    "#CRAFTED#",
+    "G#O#F#M#N",
+    "OUNCE#I#A",
+    "L#I#C#M#Z",
+    "D#T#T#A#I",
+    "#####KHER"
   ],
   "words": [
     {
       "id": "1D",
-      "row": 1,
+      "row": 3,
       "col": 5,
       "direction": "down",
-      "answer": "CASINO",
-      "clue": "Wigan venue where Russ Winstanley played records",
-      "topic": "entertainment",
-      "source": {
-        "title": "Russ Winstanley obituary",
-        "url": "https://www.theguardian.com/music/2027/jan/01/russ-winstanley-obituary",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "1A",
-      "row": 1,
-      "col": 5,
-      "direction": "across",
-      "answer": "CHINA",
-      "clue": "Country proposing limits on runaway AI models",
+      "answer": "AFFECT",
+      "clue": "New year, new money rules: 8 changes that could ___ your wallet in 2027",
       "topic": "current_affairs",
       "source": {
-        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "title": "New year, new money rules: 8 changes that could affect your wallet in 2027",
+        "url": "https://www.indiatoday.in/business/personal-finance/story/2027-money-rules-change-new-rbi-digital-fraud-cover-banking-credit-card-loans-3073040-2027-01-01",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "2D",
-      "row": 1,
-      "col": 9,
+      "row": 3,
+      "col": 7,
       "direction": "down",
-      "answer": "ATKINSON",
-      "clue": "Gus praising the new England regime",
+      "answer": "JEMIMAH",
+      "clue": "There is little doubt that ___ is an important part of India's ODI setup",
       "topic": "sports",
       "source": {
-        "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
-        "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+        "title": "Jemimah Rodrigues must buck up, clock ticking for India's World Cup star in T20Is",
+        "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-t20i-form-womens-champions-trophy-south-africa-series-3072949-2027-01-01",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "3D",
-      "row": 2,
-      "col": 3,
-      "direction": "down",
-      "answer": "PASADENA",
-      "clue": "City where the Rose Bowl was postponed",
-      "topic": "sports",
+      "id": "3A",
+      "row": 4,
+      "col": 2,
+      "direction": "across",
+      "answer": "CRAFTED",
+      "clue": "___, not prompted: Monster makers respond to AI claims with BTS video",
+      "topic": "entertainment",
       "source": {
-        "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
-        "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+        "title": "Crafted, not prompted: Monster makers respond to AI claims with BTS video",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/crafted-not-prompted-monster-makers-respond-to-ai-claims-with-bts-video-3072944-2027-01-01",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "4D",
-      "row": 3,
-      "col": 7,
+      "row": 4,
+      "col": 3,
       "direction": "down",
-      "answer": "PEREZ",
-      "clue": "Louie of Los Lobos",
+      "answer": "RONIT",
+      "clue": "Until we meet again: Ahaan Panday's farewell post for 'big brother' ___ Kanuga",
       "topic": "entertainment",
       "source": {
-        "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
-        "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "5A",
-      "row": 4,
-      "col": 1,
-      "direction": "across",
-      "answer": "JUSTICE",
-      "clue": "What the Swiss president says bereaved families deserve",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-        "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+        "title": "Until we meet again: Ahaan Panday's farewell post for 'big brother' Ronit Kanuga",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-farewell-post-for-big-brother-ronit-kanuga-until-we-meet-again-3072941-2027-01-01",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "5D",
-      "row": 4,
+      "row": 5,
       "col": 1,
       "direction": "down",
-      "answer": "JAZZ",
-      "clue": "Genre that might not be your jam",
-      "topic": "entertainment",
+      "answer": "GOLD",
+      "clue": "The women's team also secured ___, making it a memorable campaign for Indian cricket in Japan",
+      "topic": "sports",
       "source": {
-        "title": "If jazz isn’t your jam, don’t worry",
-        "url": "https://www.theguardian.com/music/2027/jan/01/if-jazz-isnt-your-jam-dont-worry",
+        "title": "India's 2027 cricket calendar: From BGT to World Cup, a blockbuster year awaits",
+        "url": "https://www.indiatoday.in/sports/cricket/story/india-2027-cricket-schedule-border-gavaskar-trophy-odi-world-cup-3072743-2027-01-01",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "6A",
-      "row": 9,
-      "col": 2,
-      "direction": "across",
-      "answer": "BALL",
-      "clue": "What a cricket batter can choose to leave",
+      "id": "6D",
+      "row": 5,
+      "col": 9,
+      "direction": "down",
+      "answer": "NAZIR",
+      "clue": "OGDCL were 138-3 in the 28th over and Rohail ___ had just walked in",
       "topic": "sports",
       "source": {
-        "title": "The ability to leave is crucial in cricket",
-        "url": "https://www.theguardian.com/sport/2027/jan/01/the-ability-to-leave-is-crucial-in-cricket",
+        "title": "Babar Azam begins World Cup year with century, nears Ricky Ponting in elite list",
+        "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-century-ricky-ponting-record-pakistan-cricket-list-a-hundreds-3073053-2027-01-01",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "row": 6,
+      "col": 1,
+      "direction": "across",
+      "answer": "OUNCE",
+      "clue": "ING Research expects silver to average around $49 per ___ in 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold, silver outlook 2027: Will precious metals recover after a volatile year?",
+        "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-outlook-2027-which-will-profit-more-interest-rates-dollar-demand-recovery-3073066-2027-01-01",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 6,
+      "direction": "across",
+      "answer": "KHER",
+      "clue": "You've added years to her life: Anupam ___ thanks PM Modi for meeting his mother",
+      "topic": "entertainment",
+      "source": {
+        "title": "You've added years to her life: Anupam Kher thanks PM Modi for meeting his mother",
+        "url": "https://www.indiatoday.in/movies/celebrities/story/anupam-kher-thanks-pm-modi-fulfilling-mother-dulari-kher-wish-3072977-2027-01-01",
         "published_date": "2027-01-01"
       }
     }
@@ -131,114 +131,114 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "FLOODING"
-        },
-        {
-          "word": "2D",
-          "guess": "ATKINSON"
-        },
-        {
-          "word": "1A",
-          "guess": "CHINA"
-        },
-        {
-          "word": "5A",
-          "guess": "JUSTICE"
-        },
-        {
           "word": "4D",
-          "guess": "PEREZ"
+          "guess": "RONIT"
         },
         {
-          "word": "5D",
-          "guess": "JAZZ"
-        },
-        {
-          "word": "6A",
-          "guess": "TEST"
+          "word": "3A",
+          "guess": "CRAFTED"
         },
         {
           "word": "1D",
-          "guess": "CHAIRS"
+          "guess": "AFFECT"
+        },
+        {
+          "word": "8A",
+          "guess": "KHER"
+        },
+        {
+          "word": "2D",
+          "guess": "JEMIMAH"
+        },
+        {
+          "word": "5D",
+          "guess": "YEAR"
+        },
+        {
+          "word": "6D",
+          "guess": "BABAR"
+        },
+        {
+          "word": "7A",
+          "guess": "VENUE"
         }
       ],
-      "gave_up": false,
+      "gave_up": true,
       "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ATKINSON"
+          "word": "4D",
+          "guess": "RONIT"
         },
         {
           "word": "1D",
-          "guess": "CASINO"
+          "guess": "AFFECT"
         },
         {
-          "word": "5A",
-          "guess": "JUSTICE"
+          "word": "3A",
+          "guess": "CRAFTED"
         },
         {
-          "word": "1A",
-          "guess": "CHINA"
+          "word": "8A",
+          "guess": "KHER"
         },
         {
-          "word": "4D",
-          "guess": "PEREZ"
+          "word": "2D",
+          "guess": "JEMIMAH"
+        },
+        {
+          "word": "7A",
+          "guess": "RANGE"
         },
         {
           "word": "5D",
-          "guess": "JAZZ"
+          "guess": "KING"
         },
         {
-          "word": "3D",
-          "guess": "MISTAKES"
-        },
-        {
-          "word": "6A",
-          "guess": "BOWL"
+          "word": "6D",
+          "guess": "ACTOR"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ATKINSON"
-        },
-        {
-          "word": "1A",
-          "guess": "CHINA"
-        },
-        {
-          "word": "5A",
-          "guess": "JUSTICE"
-        },
-        {
           "word": "4D",
-          "guess": "PEREZ"
+          "guess": "RONIT"
         },
         {
-          "word": "5D",
-          "guess": "JAZZ"
+          "word": "3A",
+          "guess": "CRAFTED"
+        },
+        {
+          "word": "8A",
+          "guess": "KHER"
         },
         {
           "word": "1D",
-          "guess": "CHOICE"
+          "guess": "AFFECT"
         },
         {
-          "word": "3D",
-          "guess": "RESEARCH"
+          "word": "7A",
+          "guess": "RANGE"
         },
         {
-          "word": "6A",
-          "guess": "BOWL"
+          "word": "2D",
+          "guess": "JEMIMAH"
+        },
+        {
+          "word": "5D",
+          "guess": "BANK"
+        },
+        {
+          "word": "6D",
+          "guess": "CYBER"
         }
       ],
       "gave_up": false,

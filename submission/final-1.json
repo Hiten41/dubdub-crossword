@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-30",
+  "news_date": "2026-12-19",
   "grid": [
-    "M#E###B#C",
-    "E#F##ALDI",
-    "T#I#J#I#N",
-    "AIRPORT#E",
-    "L#A#C#Z#M",
-    "####K###A",
-    "COPPER###",
-    "####Y####",
-    "#########"
+    "KNICKS###",
+    "####U####",
+    "##B#M##H#",
+    "OPERATION",
+    "P#L#R##L#",
+    "E#A####M#",
+    "R#R##PREM",
+    "A#U####S#",
+    "#ISLAND##"
   ],
   "words": [
     {
-      "id": "1D",
+      "id": "1A",
       "row": 1,
       "col": 1,
-      "direction": "down",
-      "answer": "METAL",
-      "clue": "Heavy genre rediscovered alongside Midwest emo",
-      "topic": "entertainment",
+      "direction": "across",
+      "answer": "KNICKS",
+      "clue": "‘It’s unacceptable’: Mike Brown tears into struggling ___ after seventh loss in 10 games",
+      "topic": "sports",
       "source": {
-        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
-        "published_date": "2026-12-30"
+        "title": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/new-york-knicks-mike-brown-washington-wizards-nba-slump",
+        "published_date": "2026-12-19"
       }
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 3,
+      "col": 5,
       "direction": "down",
-      "answer": "EFIRA",
-      "clue": "Virginie who spoke about taking risks",
-      "topic": "entertainment",
+      "answer": "KUMAR",
+      "clue": "Nathan Aspinall fights back at PDC World Darts after ___ denies De Decker",
+      "topic": "sports",
       "source": {
-        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
-        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
-        "published_date": "2026-12-30"
+        "title": "Nathan Aspinall fights back at PDC World Darts after Kumar denies De Decker",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
+        "published_date": "2026-12-19"
       }
     },
     {
       "id": "3D",
-      "row": 1,
-      "col": 7,
+      "row": 3,
+      "col": 3,
       "direction": "down",
-      "answer": "BLITZ",
-      "clue": "Fast chess format played by Bodhana Sivanandan",
-      "topic": "sports",
+      "answer": "BELARUS",
+      "clue": "Russian-born 66-year-old who fled to ___ suspected of bringing vehicle into Ukraine on instructions from Russia",
+      "topic": "current_affairs",
       "source": {
-        "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-        "published_date": "2026-12-30"
+        "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+        "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+        "published_date": "2026-12-19"
       }
     },
     {
       "id": "4D",
-      "row": 1,
-      "col": 9,
+      "row": 3,
+      "col": 8,
       "direction": "down",
-      "answer": "CINEMA",
-      "clue": "UK industry eyeing a billion-pound box office",
+      "answer": "HOLMES",
+      "clue": "Elizabeth ___ is attempting to take back control. Is You Can See Everything the reason?",
       "topic": "entertainment",
       "source": {
-        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
-        "published_date": "2026-12-30"
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
       }
     },
     {
       "id": "5A",
-      "row": 2,
-      "col": 6,
+      "row": 4,
+      "col": 1,
       "direction": "across",
-      "answer": "ALDI",
-      "clue": "Supermarket reporting 65 million transactions",
+      "answer": "OPERATION",
+      "clue": "Rio beaches’ zero-tolerance ___ ’targeting Black and poor people’",
       "topic": "current_affairs",
       "source": {
-        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-        "published_date": "2026-12-30"
+        "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+        "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+        "published_date": "2026-12-19"
       }
     },
     {
-      "id": "6D",
-      "row": 3,
-      "col": 5,
+      "id": "5D",
+      "row": 4,
+      "col": 1,
       "direction": "down",
-      "answer": "JOCKEY",
-      "clue": "Billy Loughnane's profession",
+      "answer": "OPERA",
+      "clue": "Bonnets, bells and bah humbugs as ___ North sets Christmas Carol to music",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "answer": "PREM",
+      "clue": "George Ford produced another inspirational display to help Sale beat the ___ leaders, Leicester , 31-24",
       "topic": "sports",
       "source": {
-        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
-        "published_date": "2026-12-30"
+        "title": "Saracens go second after Daly and George dampen Gloucester’s fast start",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/gloucester-saracens-prem-rugby-union-match-report",
+        "published_date": "2026-12-19"
       }
     },
     {
       "id": "7A",
-      "row": 4,
-      "col": 1,
+      "row": 9,
+      "col": 2,
       "direction": "across",
-      "answer": "AIRPORT",
-      "clue": "Saudi transport hub targeted by the Houthis",
+      "answer": "ISLAND",
+      "clue": "The plan does not take effect unless the Nevis ___ assembly and the national assembly pass it into law",
       "topic": "current_affairs",
       "source": {
-        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "8A",
-      "row": 7,
-      "col": 1,
-      "direction": "across",
-      "answer": "COPPER",
-      "clue": "Metal in the network BT is switching off",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
-        "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
-        "published_date": "2026-12-30"
+        "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+        "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+        "published_date": "2026-12-19"
       }
     }
   ],
@@ -131,75 +131,75 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "WORLD"
-        },
-        {
-          "word": "2D",
-          "guess": "EFIRA"
-        },
-        {
-          "word": "7A",
-          "guess": "AIRPORT"
-        },
-        {
-          "word": "1D",
-          "guess": "METAL"
-        },
-        {
-          "word": "8A",
-          "guess": "COPPER"
-        },
-        {
-          "word": "6D",
-          "guess": "JOCKEY"
-        },
-        {
-          "word": "4D",
-          "guess": "CINEMA"
+          "word": "5D",
+          "guess": "OPERA"
         },
         {
           "word": "5A",
-          "guess": ""
+          "guess": "OPERATION"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "1A",
+          "guess": "KNICKS"
+        },
+        {
+          "word": "6A",
+          "guess": "THEM"
+        },
+        {
+          "word": "7A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "3D",
+          "guess": "CENTURY"
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "2D",
-          "guess": "EFIRA"
+          "guess": "KUMAR"
         },
         {
-          "word": "7A",
-          "guess": "AIRPORT"
-        },
-        {
-          "word": "1D",
-          "guess": "METAL"
-        },
-        {
-          "word": "4D",
-          "guess": "CINEMA"
-        },
-        {
-          "word": "3D",
-          "guess": "SEATS"
-        },
-        {
-          "word": "8A",
-          "guess": "COPPER"
+          "word": "1A",
+          "guess": "KNICKS"
         },
         {
           "word": "5A",
-          "guess": ""
+          "guess": "OPERATION"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "5D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "7A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "3D",
+          "guess": "BECAUSE"
+        },
+        {
+          "word": "6A",
+          "guess": "THEM"
         }
       ],
       "gave_up": false,
@@ -210,39 +210,39 @@
       "attempts": [
         {
           "word": "2D",
-          "guess": "EFIRA"
+          "guess": "KUMAR"
         },
         {
-          "word": "7A",
-          "guess": "AIRPORT"
+          "word": "1A",
+          "guess": "KNICKS"
         },
         {
-          "word": "1D",
-          "guess": "METAL"
-        },
-        {
-          "word": "8A",
-          "guess": "COPPER"
-        },
-        {
-          "word": "4D",
-          "guess": "CINEMA"
+          "word": "5D",
+          "guess": "OPERA"
         },
         {
           "word": "5A",
-          "guess": "ALDI"
+          "guess": "OPERATION"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "SERVICE"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "7A",
+          "guess": "CRYPTO"
+        },
+        {
+          "word": "6A",
+          "guess": "DREW"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }
