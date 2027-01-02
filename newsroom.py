@@ -75,7 +75,7 @@ def express_links(day, topic):
     return list(found.items())
 
 
-def index(day, item):
+def index(day, item, *, normalize=True):
     url, topic = item
     try:
         article = page(url)
@@ -89,7 +89,9 @@ def index(day, item):
             selector = "#pcl-full-content .translation-content-en p"
             for block in article.select(".story_details .ad-block, .story_details .also-read"):
                 block.decompose()
-        paragraphs = [" ".join(p.get_text(" ", strip=True).split()) for p in article.select(selector)]
+        paragraphs = [p.get_text(" ", strip=True) for p in article.select(selector)]
+        if normalize:
+            paragraphs = [" ".join(p.split()) for p in paragraphs]
         body = " ".join(paragraphs)
         if len(body) < 250:
             return None
@@ -138,10 +140,14 @@ def restore_body(article):
         body = path.read_text(encoding="utf8")
     else:
         day = date.fromisoformat(article["published_date"])
-        result = index(day, (article["url"], article["topic"]))
+        result = index(day, (article["url"], article["topic"]), normalize=False)
         if result is None:
             raise RuntimeError(f"Source unavailable: {article['url']}")
+        # Earlier snapshots retained the publisher's original spacing.
         body = result["body"]
+        if hashlib.sha256(body.encode()).hexdigest() != article["body_sha256"]:
+            body = " ".join(body.split())
+            result["body"] = body
         cache_body(result)
     if hashlib.sha256(body.encode()).hexdigest() != article["body_sha256"]:
         print(f"Publisher has updated {article['url']}. Results may differ.", flush=True)
