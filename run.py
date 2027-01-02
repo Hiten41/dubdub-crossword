@@ -4,11 +4,12 @@ import json
 
 from creator import Policy, create, serialize
 from clues import generate
+from newsroom import restore_articles
 from player import LIMITS, play
 
 ROOT = Path(__file__).resolve().parent
 TRAIN = ("2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29")
-FINAL = ("2026-12-19", "2026-12-21", "2027-01-01")
+FINAL = ("2026-12-16", "2026-12-17", "2027-01-01")
 
 
 def load(day):
@@ -16,6 +17,7 @@ def load(day):
     stories = list(json.loads(path.read_text(encoding="utf-8")).values())
     if any(story["published_date"] != day for story in stories):
         raise ValueError(f"Mixed publication dates in {path}")
+    restore_articles(stories)
     return generate(stories), stories
 
 
@@ -50,6 +52,7 @@ def train(suffix=""):
     policy = Policy()
     log = []
     for i, day in enumerate(TRAIN, 1):
+        print(f"Training round {i} on {day}", flush=True)
         puzzle, entries, bands = round_trip(day, policy, f"round-{i}", suffix)
         changes = policy.update(entries, puzzle["plays"], bands)
         log.append(dict(round=i, news_date=day, solved=scores(puzzle),

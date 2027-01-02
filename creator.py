@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from random import Random
 
 from player import LIMITS, candidates, read
+from semantic import embed
 
 
 @dataclass(frozen=True)
@@ -129,6 +130,8 @@ def build(pool, rng, topic_limit):
 
 def create(pool, policy, day, articles, suffix=""):
     rng = Random(day + suffix)
+    # Batch the same query embeddings used in candidate retrieval.
+    embed([entry.clue.replace("___", "") for entry in pool], "search_query: ")
     documents = {p: read(articles, p) for p in LIMITS}
     evidence = {e.answer: {p: difficulty(e, docs) for p, docs in documents.items()} for e in pool}
     best = None

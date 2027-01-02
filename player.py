@@ -1,8 +1,8 @@
 """A stateless reader. Its only puzzle inputs are public clues and feedback."""
-from collections import Counter
-from math import log
 import re
 import unicodedata
+
+from semantic import read, candidates
 
 LIMITS = {"sports_fan": 3, "entertainment_fan": 4, "current_affairs_fan": 6}
 STOP = set("THE AND FOR WHO WITH WHAT FROM THAT THIS ABOUT HIS HER ITS HAS WAS ARE HAD "
@@ -13,31 +13,6 @@ STOP = set("THE AND FOR WHO WITH WHAT FROM THAT THIS ABOUT HIS HER ITS HAS WAS A
 def tokens(text):
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
     return re.findall("[A-Z]+", text.upper())
-
-
-def read(articles, persona):
-    documents = []
-    for article in articles:
-        headline = Counter(tokens(article["title"]))
-        body = article["terms"] if article["topic"] + "_fan" == persona else {}
-        documents.append((headline, body))
-    return documents
-
-
-def candidates(clue, length, documents):
-    query = set(tokens(clue)) - STOP
-    scores = {}
-    for headline, body in documents:
-        overlap = sum(2 if word in headline else 1 for word in query
-                      if len(word) >= 3 and (word in headline or word in body))
-        if not overlap:
-            continue
-        for word in set(headline) | body.keys():
-            if len(word) != length or word in STOP or word in query:
-                continue
-            value = overlap + 2 * (word in headline) + log(1 + body.get(word, 0))
-            scores[word] = max(value, scores.get(word, 0))
-    return sorted(scores.items(), key=lambda pair: (-pair[1], pair[0]))
 
 
 def play(persona, slots, articles, check_guess):
