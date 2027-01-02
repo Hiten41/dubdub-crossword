@@ -1,72 +1,72 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-19",
+  "news_date": "2026-12-16",
   "grid": [
-    "KNICKS###",
-    "####U####",
-    "##B#M##H#",
-    "OPERATION",
-    "P#L#R##L#",
-    "E#A####M#",
-    "R#R##PREM",
-    "A#U####S#",
-    "#ISLAND##"
+    "###Z##C##",
+    "S#TEACHER",
+    "P##L##R##",
+    "ARGENTINA",
+    "I##N##S#D",
+    "N##S##T#A",
+    "#ACKERMAN",
+    "###Y##A#A",
+    "MERYL#S##"
   ],
   "words": [
     {
-      "id": "1A",
+      "id": "1D",
       "row": 1,
-      "col": 1,
-      "direction": "across",
-      "answer": "KNICKS",
-      "clue": "‘It’s unacceptable’: Mike Brown tears into struggling ___ after seventh loss in 10 games",
-      "topic": "sports",
+      "col": 4,
+      "direction": "down",
+      "answer": "ZELENSKYY",
+      "clue": "Sebastian Stan to star in Volodymyr ___ biopic",
+      "topic": "entertainment",
       "source": {
-        "title": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
-        "url": "https://www.theguardian.com/sport/2026/dec/19/new-york-knicks-mike-brown-washington-wizards-nba-slump",
-        "published_date": "2026-12-19"
+        "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+        "published_date": "2026-12-16"
       }
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 5,
+      "col": 7,
       "direction": "down",
-      "answer": "KUMAR",
-      "clue": "Nathan Aspinall fights back at PDC World Darts after ___ denies De Decker",
-      "topic": "sports",
+      "answer": "CHRISTMAS",
+      "clue": "Mud and mistletoe: ___ in the trenches – archive, 1916",
+      "topic": "current_affairs",
       "source": {
-        "title": "Nathan Aspinall fights back at PDC World Darts after Kumar denies De Decker",
-        "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
-        "published_date": "2026-12-19"
+        "title": "Mud and mistletoe: Christmas in the trenches – archive, 1916",
+        "url": "https://www.theguardian.com/world/2026/dec/16/first-world-war-christmas-trenches-1916",
+        "published_date": "2026-12-16"
       }
     },
     {
       "id": "3D",
-      "row": 3,
-      "col": 3,
+      "row": 2,
+      "col": 1,
       "direction": "down",
-      "answer": "BELARUS",
-      "clue": "Russian-born 66-year-old who fled to ___ suspected of bringing vehicle into Ukraine on instructions from Russia",
-      "topic": "current_affairs",
+      "answer": "SPAIN",
+      "clue": "Rory McIlroy will help to design the course for the 2031 Ryder Cup in ___",
+      "topic": "sports",
       "source": {
-        "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-        "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-        "published_date": "2026-12-19"
+        "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+        "published_date": "2026-12-16"
       }
     },
     {
-      "id": "4D",
-      "row": 3,
-      "col": 8,
-      "direction": "down",
-      "answer": "HOLMES",
-      "clue": "Elizabeth ___ is attempting to take back control. Is You Can See Everything the reason?",
-      "topic": "entertainment",
+      "id": "4A",
+      "row": 2,
+      "col": 3,
+      "direction": "across",
+      "answer": "TEACHER",
+      "clue": "Swedish ___ fined for taping shut mouths of six-year-old pupils",
+      "topic": "current_affairs",
       "source": {
-        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
-        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
-        "published_date": "2026-12-19"
+        "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+        "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+        "published_date": "2026-12-16"
       }
     },
     {
@@ -74,55 +74,55 @@
       "row": 4,
       "col": 1,
       "direction": "across",
-      "answer": "OPERATION",
-      "clue": "Rio beaches’ zero-tolerance ___ ’targeting Black and poor people’",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-        "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-        "published_date": "2026-12-19"
-      }
-    },
-    {
-      "id": "5D",
-      "row": 4,
-      "col": 1,
-      "direction": "down",
-      "answer": "OPERA",
-      "clue": "Bonnets, bells and bah humbugs as ___ North sets Christmas Carol to music",
+      "answer": "ARGENTINA",
+      "clue": "U sually when ___ is on tenterhooks ahead of a World Cup final, Lionel Messi is involved",
       "topic": "entertainment",
       "source": {
-        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
-        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
-        "published_date": "2026-12-19"
+        "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+        "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+        "published_date": "2026-12-16"
       }
     },
     {
-      "id": "6A",
-      "row": 7,
-      "col": 6,
-      "direction": "across",
-      "answer": "PREM",
-      "clue": "George Ford produced another inspirational display to help Sale beat the ___ leaders, Leicester , 31-24",
-      "topic": "sports",
+      "id": "6D",
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "answer": "ADANA",
+      "clue": "Application to European court of human rights claims actor and director killed judge in self-defence in ___ motel",
+      "topic": "current_affairs",
       "source": {
-        "title": "Saracens go second after Daly and George dampen Gloucester’s fast start",
-        "url": "https://www.theguardian.com/sport/2026/dec/19/gloucester-saracens-prem-rugby-union-match-report",
-        "published_date": "2026-12-19"
+        "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+        "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+        "published_date": "2026-12-16"
       }
     },
     {
       "id": "7A",
-      "row": 9,
+      "row": 7,
       "col": 2,
       "direction": "across",
-      "answer": "ISLAND",
-      "clue": "The plan does not take effect unless the Nevis ___ assembly and the national assembly pass it into law",
-      "topic": "current_affairs",
+      "answer": "ACKERMAN",
+      "clue": "South Africa: Markram, ___, Hamza, Bavuma (c), Pretorius, Rickelton (wk), Mulder, Jansen, Harmer, Rabada, Nortje",
+      "topic": "sports",
       "source": {
-        "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-        "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-        "published_date": "2026-12-19"
+        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "answer": "MERYL",
+      "clue": "The lion, the witch and the Woodbines: why does ___ Streep’s Aslan sound like she’s on 60 a day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
       }
     }
   ],
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "OPERA"
+          "word": "1D",
+          "guess": "ZELENSKYY"
         },
         {
-          "word": "5A",
-          "guess": "OPERATION"
+          "word": "8A",
+          "guess": "MERYL"
         },
         {
-          "word": "4D",
-          "guess": "HOLMES"
+          "word": "4A",
+          "guess": "TEACHER"
         },
         {
           "word": "2D",
-          "guess": "KUMAR"
-        },
-        {
-          "word": "1A",
-          "guess": "KNICKS"
-        },
-        {
-          "word": "6A",
-          "guess": "THEM"
+          "guess": "CHRISTMAS"
         },
         {
           "word": "7A",
-          "guess": "AFRICA"
+          "guess": "ACKERMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DEFENDING"
         },
         {
           "word": "3D",
-          "guess": "CENTURY"
+          "guess": "DRAMA"
+        },
+        {
+          "word": "6D",
+          "guess": "JONNY"
         }
       ],
       "gave_up": true,
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "KUMAR"
+          "word": "4A",
+          "guess": "TEACHER"
         },
         {
-          "word": "1A",
-          "guess": "KNICKS"
+          "word": "2D",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "1D",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "8A",
+          "guess": "MERYL"
         },
         {
           "word": "5A",
-          "guess": "OPERATION"
-        },
-        {
-          "word": "5D",
-          "guess": "OPERA"
-        },
-        {
-          "word": "4D",
-          "guess": "HOLMES"
-        },
-        {
-          "word": "7A",
-          "guess": "COMEDY"
+          "guess": "ARGENTINA"
         },
         {
           "word": "3D",
-          "guess": "BECAUSE"
+          "guess": "DRAMA"
         },
         {
-          "word": "6A",
-          "guess": "THEM"
+          "word": "6D",
+          "guess": "ALDEN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
@@ -209,36 +209,36 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "8A",
+          "guess": "MERYL"
+        },
+        {
+          "word": "1D",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "4A",
+          "guess": "TEACHER"
+        },
+        {
           "word": "2D",
-          "guess": "KUMAR"
-        },
-        {
-          "word": "1A",
-          "guess": "KNICKS"
-        },
-        {
-          "word": "5D",
-          "guess": "OPERA"
-        },
-        {
-          "word": "5A",
-          "guess": "OPERATION"
-        },
-        {
-          "word": "4D",
-          "guess": "HOLMES"
+          "guess": "CHRISTMAS"
         },
         {
           "word": "3D",
-          "guess": "SERVICE"
+          "guess": "DRAMA"
+        },
+        {
+          "word": "5A",
+          "guess": "ASSERTING"
+        },
+        {
+          "word": "6D",
+          "guess": "ADANA"
         },
         {
           "word": "7A",
-          "guess": "CRYPTO"
-        },
-        {
-          "word": "6A",
-          "guess": "DREW"
+          "guess": ""
         }
       ],
       "gave_up": false,

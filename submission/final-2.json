@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-2",
-  "news_date": "2026-12-21",
+  "news_date": "2026-12-17",
   "grid": [
-    "H####B###",
-    "U##VALLI#",
-    "M#R##A###",
-    "PROTEST#A",
-    "H#U##T##C",
-    "R#T##SLOT",
-    "I#E#####O",
-    "E#######R",
-    "SPORTING#"
+    "######L#A",
+    "#####GIRL",
+    "F###L#V#E",
+    "O###A#E#X",
+    "R#S#N###A",
+    "COALITION",
+    "E#R#####D",
+    "#DATES##R",
+    "########A"
   ],
   "words": [
     {
       "id": "1D",
       "row": 1,
-      "col": 1,
+      "col": 7,
       "direction": "down",
-      "answer": "HUMPHRIES",
-      "clue": "Luke ___, 2024 champion, storms through",
-      "topic": "sports",
+      "answer": "LIVE",
+      "clue": "Harvey Goldsmith, concert promoter behind ___ Aid and hundreds of major events, dies aged 80",
+      "topic": "entertainment",
       "source": {
-        "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
-        "published_date": "2026-12-21"
+        "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+        "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "2D",
       "row": 1,
-      "col": 6,
+      "col": 9,
       "direction": "down",
-      "answer": "BLASTS",
-      "clue": "EU sends experts to Serbia to help investigate explosives factory ___",
-      "topic": "current_affairs",
+      "answer": "ALEXANDRA",
+      "clue": "Gerwyn Price crashed out of the World Darts Championship as Raymond Smith produced a huge ___ Palace shock",
+      "topic": "sports",
       "source": {
-        "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-        "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-        "published_date": "2026-12-21"
+        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "3A",
       "row": 2,
-      "col": 4,
+      "col": 6,
       "direction": "across",
-      "answer": "VALLI",
-      "clue": "Frankie ___, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "answer": "GIRL",
+      "clue": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a ___ So in Love",
       "topic": "entertainment",
       "source": {
-        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
-        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-        "published_date": "2026-12-21"
+        "title": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "4D",
       "row": 3,
-      "col": 3,
+      "col": 1,
       "direction": "down",
-      "answer": "ROUTE",
-      "clue": "Stoppage means hazardous journey via occupied southern Ukraine is only overland ___ from Russia to Crimea",
+      "answer": "FORCE",
+      "clue": "The new civilian police ___ is a step towards security arrangements to replace Hamas rule in the territory",
       "topic": "current_affairs",
       "source": {
-        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-        "published_date": "2026-12-21"
+        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+        "published_date": "2026-12-17"
       }
     },
     {
-      "id": "5A",
-      "row": 4,
-      "col": 1,
-      "direction": "across",
-      "answer": "PROTEST",
-      "clue": "Golan promised to respect valid ___ while cracking down on attempts to destabilise Israel through force",
-      "topic": "current_affairs",
+      "id": "5D",
+      "row": 3,
+      "col": 5,
+      "direction": "down",
+      "answer": "LANI",
+      "clue": "‘I wouldn’t change the hardships’: ___ Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+      "topic": "sports",
       "source": {
-        "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-        "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-        "published_date": "2026-12-21"
+        "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "6D",
-      "row": 4,
-      "col": 9,
+      "row": 5,
+      "col": 3,
       "direction": "down",
-      "answer": "ACTOR",
-      "clue": "Lance Henriksen, ___ who starred in Aliens, Millennium and The Terminator, dies aged 86",
-      "topic": "entertainment",
+      "answer": "SARA",
+      "clue": "Philippine senate convicts ___ Duterte in move that ends her 2028 presidential bid",
+      "topic": "current_affairs",
       "source": {
-        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
-        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
-        "published_date": "2026-12-21"
+        "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+        "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "7A",
       "row": 6,
-      "col": 6,
+      "col": 1,
       "direction": "across",
-      "answer": "SLOT",
-      "clue": "Clamour for switching Derby back to midweek ___ is seriously misplaced",
-      "topic": "sports",
+      "answer": "COALITION",
+      "clue": "Search comes as Vox seeks to form ruling ___ after successful election campaign focused on state corruption",
+      "topic": "current_affairs",
       "source": {
-        "title": "Clamour for switching Derby back to midweek slot is seriously misplaced",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
-        "published_date": "2026-12-21"
+        "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+        "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+        "published_date": "2026-12-17"
       }
     },
     {
       "id": "8A",
-      "row": 9,
-      "col": 1,
+      "row": 8,
+      "col": 2,
       "direction": "across",
-      "answer": "SPORTING",
-      "clue": "My ___ moment of the year took place on the streets of London",
-      "topic": "sports",
+      "answer": "DATES",
+      "clue": "The Israeli-American Council published a petition calling for Macklemore to be removed from the remaining tour ___",
+      "topic": "entertainment",
       "source": {
-        "title": "My sporting moment of the year took place on the streets of London",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
-        "published_date": "2026-12-21"
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
       }
     }
   ],
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "VALLI"
-        },
-        {
-          "word": "2D",
-          "guess": "BLASTS"
-        },
-        {
           "word": "6D",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "7A",
-          "guess": "SLOT"
-        },
-        {
-          "word": "8A",
-          "guess": "SPORTING"
+          "guess": "SARA"
         },
         {
           "word": "1D",
-          "guess": "CHRISTMAS"
+          "guess": "LIVE"
         },
         {
-          "word": "5A",
-          "guess": "AGAINST"
+          "word": "3A",
+          "guess": "GIRL"
+        },
+        {
+          "word": "2D",
+          "guess": "ALEXANDRA"
+        },
+        {
+          "word": "5D",
+          "guess": "LANI"
+        },
+        {
+          "word": "8A",
+          "guess": "WAGES"
         },
         {
           "word": "4D",
-          "guess": "SPORT"
+          "guess": "EGYPT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": true,
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "VALLI"
-        },
-        {
-          "word": "2D",
-          "guess": "BLASTS"
-        },
-        {
-          "word": "7A",
-          "guess": "SLOT"
+          "word": "5D",
+          "guess": "LANI"
         },
         {
           "word": "6D",
-          "guess": "ACTOR"
+          "guess": "SARA"
         },
         {
           "word": "8A",
-          "guess": "SPORTING"
+          "guess": "DATES"
         },
         {
-          "word": "4D",
-          "guess": "DYLAN"
-        },
-        {
-          "word": "5A",
-          "guess": "BECAUSE"
+          "word": "3A",
+          "guess": "GIRL"
         },
         {
           "word": "1D",
-          "guess": "ALTRUISTS"
+          "guess": "LIVE"
+        },
+        {
+          "word": "2D",
+          "guess": "CLASSICAL"
+        },
+        {
+          "word": "4D",
+          "guess": "EGYPT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "LIVE"
+        },
+        {
           "word": "3A",
-          "guess": "VALLI"
+          "guess": "GIRL"
+        },
+        {
+          "word": "5D",
+          "guess": "LANI"
         },
         {
           "word": "6D",
-          "guess": "ACTOR"
+          "guess": "SARA"
         },
         {
           "word": "7A",
-          "guess": "SLOT"
-        },
-        {
-          "word": "2D",
-          "guess": "BLASTS"
-        },
-        {
-          "word": "8A",
-          "guess": "SPORTING"
+          "guess": "COALITION"
         },
         {
           "word": "4D",
-          "guess": "KERCH"
+          "guess": "FORCE"
         },
         {
-          "word": "5A",
-          "guess": "AGAINST"
+          "word": "8A",
+          "guess": "FACED"
         },
         {
-          "word": "1D",
-          "guess": "MINISTERS"
+          "word": "2D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

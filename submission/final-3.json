@@ -2,126 +2,126 @@
   "puzzle_id": "final-3",
   "news_date": "2027-01-01",
   "grid": [
-    "#########",
-    "#########",
-    "####A#J##",
-    "#CRAFTED#",
-    "G#O#F#M#N",
-    "OUNCE#I#A",
-    "L#I#C#M#Z",
-    "D#T#T#A#I",
-    "#####KHER"
+    "#P####S#U",
+    "#I##F#H#T",
+    "#C##AMRIT",
+    "#T##R#E#A",
+    "#U##A#Y#R",
+    "KRISHNA##",
+    "#E#A##S##",
+    "###M#####",
+    "##NETAJI#"
   ],
   "words": [
     {
       "id": "1D",
-      "row": 3,
-      "col": 5,
+      "row": 1,
+      "col": 2,
       "direction": "down",
-      "answer": "AFFECT",
-      "clue": "New year, new money rules: 8 changes that could ___ your wallet in 2027",
-      "topic": "current_affairs",
+      "answer": "PICTURE",
+      "clue": "Meanwhile, Salman Khan’s manager Jordy Patel took to Instagram and shared a ___ of the actor",
+      "topic": "entertainment",
       "source": {
-        "title": "New year, new money rules: 8 changes that could affect your wallet in 2027",
-        "url": "https://www.indiatoday.in/business/personal-finance/story/2027-money-rules-change-new-rbi-digital-fraud-cover-banking-credit-card-loans-3073040-2027-01-01",
+        "title": "Salman Khan’s photo with bruised eye sparks concern among fans",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-photo-with-bruised-eye-sparks-concern-among-fans-11029934/",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "2D",
-      "row": 3,
+      "row": 1,
       "col": 7,
       "direction": "down",
-      "answer": "JEMIMAH",
-      "clue": "There is little doubt that ___ is an important part of India's ODI setup",
+      "answer": "SHREYAS",
+      "clue": "The question over ___ Iyer’s ability to play the short ball has followed the batsman for years",
       "topic": "sports",
       "source": {
-        "title": "Jemimah Rodrigues must buck up, clock ticking for India's World Cup star in T20Is",
-        "url": "https://www.indiatoday.in/sports/cricket/story/jemimah-rodrigues-t20i-form-womens-champions-trophy-south-africa-series-3072949-2027-01-01",
+        "title": "Batting coach on concerns over Iyer’s short ball game: ‘Noise is always there’",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-short-ball-kanitkar-india-zimbabwe-odi-eden-gardens-11029918/",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "3A",
-      "row": 4,
-      "col": 2,
-      "direction": "across",
-      "answer": "CRAFTED",
-      "clue": "___, not prompted: Monster makers respond to AI claims with BTS video",
-      "topic": "entertainment",
+      "id": "3D",
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "answer": "UTTAR",
+      "clue": "There was a lot of hockey in ___ Pradesh, Tamil Nadu, Kolkata and even Delhi",
+      "topic": "sports",
       "source": {
-        "title": "Crafted, not prompted: Monster makers respond to AI claims with BTS video",
-        "url": "https://www.indiatoday.in/movies/celebrities/story/crafted-not-prompted-monster-makers-respond-to-ai-claims-with-bts-video-3072944-2027-01-01",
+        "title": "Interview: Hockey India chief on selection calls, domestic game & widening talent pool",
+        "url": "https://indianexpress.com/article/sports/hockey/rp-singh-selection-domestic-game-talent-pool-interview-11029924/",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "4D",
-      "row": 4,
-      "col": 3,
+      "row": 2,
+      "col": 5,
       "direction": "down",
-      "answer": "RONIT",
-      "clue": "Until we meet again: Ahaan Panday's farewell post for 'big brother' ___ Kanuga",
+      "answer": "FARAH",
+      "clue": "___ Khan reveals she had 13 FIRs against her: ‘They burnt my effigies in Punjab’",
       "topic": "entertainment",
       "source": {
-        "title": "Until we meet again: Ahaan Panday's farewell post for 'big brother' Ronit Kanuga",
-        "url": "https://www.indiatoday.in/movies/celebrities/story/ahaan-panday-farewell-post-for-big-brother-ronit-kanuga-until-we-meet-again-3072941-2027-01-01",
+        "title": "Farah Khan reveals she had 13 FIRs against her: ‘They burnt my effigies in Punjab’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/farah-khan-13-firs-against-her-they-burnt-my-effigies-in-punjab-11029479/",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "5D",
-      "row": 5,
-      "col": 1,
-      "direction": "down",
-      "answer": "GOLD",
-      "clue": "The women's team also secured ___, making it a memorable campaign for Indian cricket in Japan",
-      "topic": "sports",
+      "id": "5A",
+      "row": 3,
+      "col": 5,
+      "direction": "across",
+      "answer": "AMRIT",
+      "clue": "Railways’ 2027 plans: 24 ___ Bharat trains, overhaul of passenger reservation system",
+      "topic": "current_affairs",
       "source": {
-        "title": "India's 2027 cricket calendar: From BGT to World Cup, a blockbuster year awaits",
-        "url": "https://www.indiatoday.in/sports/cricket/story/india-2027-cricket-schedule-border-gavaskar-trophy-odi-world-cup-3072743-2027-01-01",
+        "title": "Railways’ 2027 plans: 24 Amrit Bharat trains, overhaul of passenger reservation system",
+        "url": "https://indianexpress.com/article/business/railways-2027-plans-24-amrit-bharat-trains-overhaul-of-passenger-reservation-system-11029782/",
         "published_date": "2027-01-01"
       }
     },
     {
-      "id": "6D",
-      "row": 5,
-      "col": 9,
-      "direction": "down",
-      "answer": "NAZIR",
-      "clue": "OGDCL were 138-3 in the 28th over and Rohail ___ had just walked in",
-      "topic": "sports",
-      "source": {
-        "title": "Babar Azam begins World Cup year with century, nears Ricky Ponting in elite list",
-        "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-century-ricky-ponting-record-pakistan-cricket-list-a-hundreds-3073053-2027-01-01",
-        "published_date": "2027-01-01"
-      }
-    },
-    {
-      "id": "7A",
+      "id": "6A",
       "row": 6,
       "col": 1,
       "direction": "across",
-      "answer": "OUNCE",
-      "clue": "ING Research expects silver to average around $49 per ___ in 2027",
-      "topic": "current_affairs",
+      "answer": "KRISHNA",
+      "clue": "‘Continuity for over 30 years makes ___ Khaitan badminton tournament special’: Pullela Gopichand",
+      "topic": "sports",
       "source": {
-        "title": "Gold, silver outlook 2027: Will precious metals recover after a volatile year?",
-        "url": "https://www.indiatoday.in/business/commodities/story/gold-silver-outlook-2027-which-will-profit-more-interest-rates-dollar-demand-recovery-3073066-2027-01-01",
+        "title": "‘Continuity for over 30 years makes Krishna Khaitan badminton tournament special’: Pullela Gopichand",
+        "url": "https://indianexpress.com/article/sports/badminton/krishna-khaitan-badminton-tournament-gopichand-hyderabad-legacy-11029720/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7D",
+      "row": 6,
+      "col": 4,
+      "direction": "down",
+      "answer": "SAME",
+      "clue": "Years later, Mysaa joins the police force as a sub-inspector and is posted in the ___ region",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mysaa movie review: Rashmika Mandanna’s action film is a snoozefest",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mysaa-review-rashmika-mandanna-film-is-a-snoozefest-11029423/",
         "published_date": "2027-01-01"
       }
     },
     {
       "id": "8A",
       "row": 9,
-      "col": 6,
+      "col": 3,
       "direction": "across",
-      "answer": "KHER",
-      "clue": "You've added years to her life: Anupam ___ thanks PM Modi for meeting his mother",
-      "topic": "entertainment",
+      "answer": "NETAJI",
+      "clue": "The Poorva Express takes around 23 hours, while the ___ Express takes approximately 26 hours",
+      "topic": "current_affairs",
       "source": {
-        "title": "You've added years to her life: Anupam Kher thanks PM Modi for meeting his mother",
-        "url": "https://www.indiatoday.in/movies/celebrities/story/anupam-kher-thanks-pm-modi-fulfilling-mother-dulari-kher-wish-3072977-2027-01-01",
+        "title": "Delhi-Howrah Amrit Bharat Express train to be second-fastest after Rajdhani, faster than Duronto",
+        "url": "https://indianexpress.com/article/india/delhi-howrah-amrit-bharat-express-journey-time-rajdhani-duronto-11029759/",
         "published_date": "2027-01-01"
       }
     }
@@ -132,35 +132,35 @@
       "attempts": [
         {
           "word": "4D",
-          "guess": "RONIT"
+          "guess": "FARAH"
         },
         {
-          "word": "3A",
-          "guess": "CRAFTED"
+          "word": "5A",
+          "guess": "AMRIT"
         },
         {
-          "word": "1D",
-          "guess": "AFFECT"
-        },
-        {
-          "word": "8A",
-          "guess": "KHER"
+          "word": "3D",
+          "guess": "UTTAR"
         },
         {
           "word": "2D",
-          "guess": "JEMIMAH"
+          "guess": "SHREYAS"
         },
         {
-          "word": "5D",
-          "guess": "YEAR"
+          "word": "6A",
+          "guess": "KRISHNA"
         },
         {
-          "word": "6D",
-          "guess": "BABAR"
+          "word": "1D",
+          "guess": "CONCERN"
         },
         {
-          "word": "7A",
-          "guess": "VENUE"
+          "word": "7D",
+          "guess": "SOON"
+        },
+        {
+          "word": "8A",
+          "guess": "SECOND"
         }
       ],
       "gave_up": true,
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "6A",
+          "guess": "KRISHNA"
+        },
+        {
           "word": "4D",
-          "guess": "RONIT"
+          "guess": "FARAH"
+        },
+        {
+          "word": "5A",
+          "guess": "AMRIT"
         },
         {
           "word": "1D",
-          "guess": "AFFECT"
+          "guess": "PICTURE"
         },
         {
-          "word": "3A",
-          "guess": "CRAFTED"
+          "word": "7D",
+          "guess": "SAME"
         },
         {
           "word": "8A",
-          "guess": "KHER"
+          "guess": "SECOND"
+        },
+        {
+          "word": "3D",
+          "guess": "HOTEL"
         },
         {
           "word": "2D",
-          "guess": "JEMIMAH"
-        },
-        {
-          "word": "7A",
-          "guess": "RANGE"
-        },
-        {
-          "word": "5D",
-          "guess": "KING"
-        },
-        {
-          "word": "6D",
-          "guess": "ACTOR"
+          "guess": ""
         }
       ],
       "gave_up": false,
@@ -210,35 +210,35 @@
       "attempts": [
         {
           "word": "4D",
-          "guess": "RONIT"
+          "guess": "FARAH"
         },
         {
-          "word": "3A",
-          "guess": "CRAFTED"
+          "word": "6A",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "5A",
+          "guess": "AMRIT"
         },
         {
           "word": "8A",
-          "guess": "KHER"
+          "guess": "NETAJI"
         },
         {
           "word": "1D",
-          "guess": "AFFECT"
+          "guess": "CONCERN"
         },
         {
-          "word": "7A",
-          "guess": "RANGE"
+          "word": "3D",
+          "guess": "UTTAR"
         },
         {
           "word": "2D",
-          "guess": "JEMIMAH"
+          "guess": ""
         },
         {
-          "word": "5D",
-          "guess": "BANK"
-        },
-        {
-          "word": "6D",
-          "guess": "CYBER"
+          "word": "7D",
+          "guess": ""
         }
       ],
       "gave_up": false,

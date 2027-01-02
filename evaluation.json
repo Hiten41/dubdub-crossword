@@ -1,10 +1,10 @@
 [
   {
-    "day": "2026-12-19",
+    "day": "2026-12-16",
     "baseline": {
       "sports_fan": 5,
       "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "current_affairs_fan": 5
     },
     "trained": {
       "sports_fan": 5,
@@ -13,16 +13,16 @@
     }
   },
   {
-    "day": "2026-12-21",
+    "day": "2026-12-17",
     "baseline": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
+      "sports_fan": 5,
+      "entertainment_fan": 6,
       "current_affairs_fan": 6
     },
     "trained": {
       "sports_fan": 5,
       "entertainment_fan": 5,
-      "current_affairs_fan": 5
+      "current_affairs_fan": 6
     }
   },
   {
@@ -30,7 +30,7 @@
     "baseline": {
       "sports_fan": 6,
       "entertainment_fan": 6,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 7
     },
     "trained": {
       "sports_fan": 5,

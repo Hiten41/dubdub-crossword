@@ -1,51 +1,60 @@
 # A crossword that learns from play
 
-Run `python run.py` with Python 3.11 or newer. The recorded experiment uses only the standard library, needs no API key and runs offline. The command trains from scratch on five dates, freezes the creator, writes three final puzzles and compares them with the initial policy. No edits or prompts are needed between rounds.
+Two agents turn a day of news into an eight-word crossword and play it as three different readers. The creator learns from attempts during five rounds. The player uses a fixed local embedding model and starts each puzzle with an empty grid.
 
-- `submission/final-1.json` through `final-3.json` contain the grids, numbered entries, source links and attempts.
-- `submission/improvement-log.json` records the number solved and each probability before and after learning.
-- `evaluation.json` gives paired results for the final dates. `python evaluate.py` repeats the comparison on five extra seeds. This takes longer than the main run.
-- `submission/choices.pdf` explains the decisions and limitations.
+## Run the experiment
 
-The assignment's checker can be placed beside `run.py` for automatic validation. The original checker is available in the [starter folder](https://drive.google.com/drive/folders/1i8kqR4JnTwrU0dtBC_jwWfH8uXf7mCGX). To validate the submitted files directly, run
+Use Python 3.11 or later and [Ollama](https://ollama.com/). Start Ollama locally, then run these commands from the repository root.
+
+```sh
+python -m pip install requests beautifulsoup4
+ollama pull nomic-embed-text
+python run.py
+```
+
+The last command runs all five learning rounds and the three final dates with no manual edits. It prints the scores for sports, entertainment and current affairs in that order. It also replays the initial policy with the same final dates and random seeds.
+
+On the first run, the importer fetches article bodies from the publishers. The reader calls Ollama at `127.0.0.1:11434`. I used `nomic-embed-text:latest` with model ID `0a109f422b47`. The first run can take several minutes. The local `.articles/` and `.vectors/` caches speed up later runs. They store source text and embeddings, with no play history or answer keys. Publisher edits or a different model build may change scores. The importer checks the source digests and reports any differences. A source that is no longer available may prevent a fresh run.
+
+## Submission files
+
+- [Three puzzles and attempt logs](submission/) include a 9×9 grid, eight connected words and source links for each date.
+- [Improvement log](submission/improvement-log.json) shows the number solved and each reader's estimated solve probabilities before and after every round.
+- [One-page write-up](submission/choices.pdf) covers design decisions, results and limitations.
+- [Paired evaluation](evaluation.json) compares the frozen creator with the initial policy. `python evaluate.py` runs an optional five-seed sensitivity check.
+
+Place the original [assignment checker](https://drive.google.com/drive/folders/1i8kqR4JnTwrU0dtBC_jwWfH8uXf7mCGX) alongside `run.py` to validate every generated puzzle. To check only the three included files, run
 
 ```sh
 python check_puzzle.py submission/final-1.json submission/final-2.json submission/final-3.json
 ```
 
-## News and dates
+## How the agents work
 
-The daily files in `news/` contain headlines, source URLs, publication dates, topics, up to three short passages and unordered word counts from article paragraphs. The importer checks the publisher's publication timestamp against the requested date. It strips author profiles and page furniture before indexing. The player sees only the headlines and, for its own topic, the article word counts.
+1. **News and clues.** `newsroom.py` checks each publication date against publisher metadata and removes author profiles and page furniture. `clues.py` finds recurring four- to nine-letter words in headlines and short passages, hides one occurrence and rejects any clue that still contains the answer. It ranks the choices by frequency, context, capitalization and length. The generator keeps both headline words and details available only in article bodies.
+2. **Grid search.** `creator.py` tries 800 seeded layouts. Each entry must cross another at a shared letter and come from a distinct story. The grid builder rejects parallel touching, mismatched letters and accidental extra runs. The objective rewards crossings and minimizes squared distance from 5.35 expected solves per reader.
+3. **Play.** Each reader sees every headline and full articles within its own topic. `semantic.py` embeds visible sentences and retrieves the 20 closest to the clue by cosine similarity. For each word of the required length, it masks that word in the source passage and compares the result with the clue. The score combines cosine similarity with this character-level match. `player.py` checks known letters and chooses its most confident remaining guess. Correct guesses reveal letters. Empty guesses count as misses. The three readers stop after three, four and six consecutive misses respectively.
+4. **Learning.** The creator uses the same retrieval rules to estimate which alternatives could survive crossings. It groups entries as clear, close or obscure based on whether zero, one or two, or more than two higher-ranked alternatives survive. Missing answers count as obscure. Each reader and group starts with one virtual hit and one virtual miss. Only actual attempts update these counts. Hits divided by total observations gives the next estimated probability. The player gets a clue, slot geometry and boolean feedback. It never receives the answer key.
 
-The five training dates are December 24, 26, 27, 28 and 29. I tested the generator on December 25. I froze the creator and player in commit `98f2226` before fetching the final stories. December 19 and 21 were new dates. January 1 was already used in an earlier experiment, so I used a fresh India Today collection and excluded the articles examined in previous runs. None of the 35 final January 1 URLs occur in the earlier two collections. January 1 is the day before the planned January 2 submission in India.
+## Evaluation
 
-`clues.py` generates the candidate pool from scratch. It selects words of four to nine letters that recur in the article, masks one occurrence in a headline or short passage, and rejects clues containing the answer. It ranks the options by context, distinctiveness, frequency and length. It keeps candidates both inside and outside the headline to vary difficulty. No answer list or handcrafted clues are required.
+The five training dates were December 24, 26, 27, 28 and 29, 2026. The semantic reader and creator were fixed at [e1e83da](https://github.com/Hiten41/dubdub-crossword/commit/e1e83da) before the new evaluation sources were collected. The final run uses 30 Guardian articles each from December 16 and 17 and 30 Indian Express articles from January 1. Both December dates were new. Earlier experiments used other January 1 coverage, so the January 1 holdout is at the article level. All 90 URLs were absent from the earlier collections. None of these plays updated the policy.
 
-## How it works
-
-1. `creator.py` tries 800 seeded layouts. It starts near the middle and adds perpendicular words at matching letters. It rejects collisions, touching parallel runs and words extending beyond the grid. The objective penalizes squared distance from 5.35 predicted solves per persona and rewards crossings. Each entry comes from a different story. The creator caps each topic at three words when coverage allows.
-2. `player.py` builds a fresh index for every play. The reader sees headlines on every topic and article word counts only for its own topic. It retrieves words of the required length from stories matching clue terms. It ranks by overlap, headline presence and log frequency. A correct guess reveals letters. The reader takes its most confident remaining slot, skips weak guesses and stops at three, four or six consecutive misses. The only feedback from the answer key is a boolean.
-3. The creator estimates difficulty using the same public retrieval rules. It considers which stronger candidates would be ruled out by letters from likely solves. Three passes approximate the spread of those letters. Clear means no stronger candidate remains, close means one or two remain, and obscure means more than two remain or the answer is absent from the retrieved list.
-4. Each persona and band starts with one virtual hit and miss. The creator adds one hit or miss per observed attempt and uses hits divided by total attempts, including the two virtual observations, as the next probability. Unattempted slots give no feedback. Only these counts carry over. The final policy is fixed for all three puzzles.
-
-## Results
-
-| Date | Initial sports / entertainment / current affairs | Learned sports / entertainment / current affairs |
+| Date | Initial policy | Learned policy |
 | --- | --- | --- |
-| Dec 19 | 5 / 4 / 4 | 5 / 5 / 5 |
-| Dec 21 | 6 / 5 / 6 | 5 / 5 / 5 |
-| Jan 1 | 6 / 6 / 6 | 5 / 5 / 5 |
+| Dec 16 | 5 / 4 / 5 | 5 / 5 / 5 |
+| Dec 17 | 5 / 6 / 6 | 5 / 5 / 6 |
+| Jan 1 | 6 / 6 / 7 | 5 / 5 / 5 |
 
-The target is 5 or 6. The initial creator hit it in 7 of 9 plays and the learned creator in 9 of 9. These are repeated runs on the same three dates, with a player whose retrieval rules are known to the creator.
+Scores are in sports, entertainment and current affairs order. The initial policy reached the target of five or six words in 7 of 9 plays. The learned policy reached it in all 9. These results describe three puzzles played by a reader whose retrieval rules the creator knows. The generated clues retain source formatting, including a split initial letter in one December 16 article.
 
-## Try another day
+## Generate an additional puzzle
 
-For an additional day with enough archive coverage, install the optional dependencies and index the stories. The date below is a tested example.
+Choose a day with adequate coverage across all three topics. The first command collects a new snapshot. The second reruns training and writes `demo.json` with the frozen creator.
 
 ```sh
-python -m pip install requests beautifulsoup4
 python newsroom.py 2026-12-25
 python run.py --day 2026-12-25
 ```
 
-This retrains on the original five dates and writes `demo.json` with the frozen policy. Use the optional `--source india` flag to read current India Today section pages. The default source is the Guardian archive. The search can fail on days with sparse coverage or incompatible word lengths.
+The default source is the Guardian archive. Use `--source express` for the Indian Express archive or `--source india` for recent India Today section pages. Sparse days with too few compatible words can fail the layout search.

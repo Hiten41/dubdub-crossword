@@ -3,19 +3,19 @@
     "round": 1,
     "news_date": "2026-12-24",
     "solved": {
-      "sports_fan": 6,
-      "entertainment_fan": 4,
+      "sports_fan": 7,
+      "entertainment_fan": 5,
       "current_affairs_fan": 4
     },
     "solve_probability_by_band": {
       "sports_fan": {
         "clear": {
           "before": 0.5,
-          "after": 0.875
+          "after": 0.889
         },
         "close": {
           "before": 0.5,
-          "after": 0.333
+          "after": 0.5
         },
         "obscure": {
           "before": 0.5,
@@ -25,7 +25,7 @@
       "entertainment_fan": {
         "clear": {
           "before": 0.5,
-          "after": 0.833
+          "after": 0.857
         },
         "close": {
           "before": 0.5,
@@ -33,7 +33,7 @@
         },
         "obscure": {
           "before": 0.5,
-          "after": 0.167
+          "after": 0.2
         }
       },
       "current_affairs_fan": {
@@ -63,12 +63,12 @@
     "solve_probability_by_band": {
       "sports_fan": {
         "clear": {
-          "before": 0.875,
-          "after": 0.923
+          "before": 0.889,
+          "after": 0.929
         },
         "close": {
-          "before": 0.333,
-          "after": 0.333
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
           "before": 0.333,
@@ -76,6 +76,20 @@
         }
       },
       "entertainment_fan": {
+        "clear": {
+          "before": 0.857,
+          "after": 0.923
+        },
+        "close": {
+          "before": 0.5,
+          "after": 0.5
+        },
+        "obscure": {
+          "before": 0.2,
+          "after": 0.143
+        }
+      },
+      "current_affairs_fan": {
         "clear": {
           "before": 0.833,
           "after": 0.917
@@ -87,20 +101,6 @@
         "obscure": {
           "before": 0.167,
           "after": 0.125
-        }
-      },
-      "current_affairs_fan": {
-        "clear": {
-          "before": 0.833,
-          "after": 0.917
-        },
-        "close": {
-          "before": 0.5,
-          "after": 0.333
-        },
-        "obscure": {
-          "before": 0.167,
-          "after": 0.143
         }
       }
     }
@@ -116,12 +116,12 @@
     "solve_probability_by_band": {
       "sports_fan": {
         "clear": {
-          "before": 0.923,
-          "after": 0.944
+          "before": 0.929,
+          "after": 0.947
         },
         "close": {
-          "before": 0.333,
-          "after": 0.333
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
           "before": 0.167,
@@ -130,15 +130,15 @@
       },
       "entertainment_fan": {
         "clear": {
-          "before": 0.917,
-          "after": 0.941
+          "before": 0.923,
+          "after": 0.944
         },
         "close": {
           "before": 0.5,
-          "after": 0.333
+          "after": 0.5
         },
         "obscure": {
-          "before": 0.125,
+          "before": 0.143,
           "after": 0.1
         }
       },
@@ -148,12 +148,12 @@
           "after": 0.944
         },
         "close": {
-          "before": 0.333,
-          "after": 0.333
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
-          "before": 0.143,
-          "after": 0.111
+          "before": 0.125,
+          "after": 0.1
         }
       }
     }
@@ -164,17 +164,17 @@
     "solved": {
       "sports_fan": 5,
       "entertainment_fan": 5,
-      "current_affairs_fan": 5
+      "current_affairs_fan": 6
     },
     "solve_probability_by_band": {
       "sports_fan": {
         "clear": {
-          "before": 0.944,
-          "after": 0.957
+          "before": 0.947,
+          "after": 0.958
         },
         "close": {
-          "before": 0.333,
-          "after": 0.333
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
           "before": 0.111,
@@ -183,12 +183,12 @@
       },
       "entertainment_fan": {
         "clear": {
-          "before": 0.941,
-          "after": 0.955
+          "before": 0.944,
+          "after": 0.957
         },
         "close": {
-          "before": 0.333,
-          "after": 0.25
+          "before": 0.5,
+          "after": 0.333
         },
         "obscure": {
           "before": 0.1,
@@ -198,14 +198,14 @@
       "current_affairs_fan": {
         "clear": {
           "before": 0.944,
-          "after": 0.957
+          "after": 0.958
         },
         "close": {
-          "before": 0.333,
-          "after": 0.333
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
-          "before": 0.111,
+          "before": 0.1,
           "after": 0.083
         }
       }
@@ -222,6 +222,20 @@
     "solve_probability_by_band": {
       "sports_fan": {
         "clear": {
+          "before": 0.958,
+          "after": 0.966
+        },
+        "close": {
+          "before": 0.5,
+          "after": 0.333
+        },
+        "obscure": {
+          "before": 0.083,
+          "after": 0.071
+        }
+      },
+      "entertainment_fan": {
+        "clear": {
           "before": 0.957,
           "after": 0.964
         },
@@ -234,32 +248,18 @@
           "after": 0.067
         }
       },
-      "entertainment_fan": {
-        "clear": {
-          "before": 0.955,
-          "after": 0.963
-        },
-        "close": {
-          "before": 0.25,
-          "after": 0.2
-        },
-        "obscure": {
-          "before": 0.083,
-          "after": 0.071
-        }
-      },
       "current_affairs_fan": {
         "clear": {
-          "before": 0.957,
-          "after": 0.964
+          "before": 0.958,
+          "after": 0.966
         },
         "close": {
-          "before": 0.333,
-          "after": 0.25
+          "before": 0.5,
+          "after": 0.5
         },
         "obscure": {
           "before": 0.083,
-          "after": 0.071
+          "after": 0.067
         }
       }
     }
